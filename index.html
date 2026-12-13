@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Mohamed Nazeh | Data Analyst &amp; Machine Learning Specialist</title>
+  <meta name="description" content="Personal portfolio of Mohamed Nazeh, a Junior Data Analyst specializing in Data Analysis, Power BI, Excel, Python, SQL, and Machine Learning." />
+  <meta name="keywords" content="Mohamed Nazeh, Data Analyst, Machine Learning, Power BI, Python, SQL, Portfolio, Zagazig University, NTI" />
+  <meta name="author" content="Mohamed Nazeh" />
+  <meta name="theme-color" content="#010736" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohamed Nazeh | Data Analyst &amp; Machine Learning Specialist" />
+  <meta property="og:description" content="Turning raw data into actionable insights. Focused on predictive modeling, interactive dashboards, and data-driven business decisions." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_EG" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Outfit, Inter, Cairo (Arabic), JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Prevent theme/language flash on initial load -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('mn_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+        var savedLang = localStorage.getItem('mn_lang');
+        if (savedLang === 'ar' || savedLang === 'en') {
+          document.documentElement.setAttribute('lang', savedLang);
+          document.documentElement.setAttribute('dir', savedLang === 'ar' ? 'rtl' : 'ltr');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skipLink">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient Animated Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-orb ambient-orb--3"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Mohamed Nazeh Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="33" height="33" rx="9" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5"/>
+            <path d="M8 25V11L14.5 19.5L21 11V25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 25V11L29 25V11" stroke="var(--accent-highlight)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">Mohamed Nazeh</span>
+          <span class="brand-role" data-i18n="brand.role">Data &amp; ML</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link" data-section="testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#services" class="nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <!-- Language Toggle -->
+        <button
+          type="button"
+          class="control-btn lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Arabic"
+          title="Switch Language"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+            <path d="M2 12h20"/>
+          </svg>
+          <span class="lang-label" id="lang-label">AR</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button
+          type="button"
+          class="control-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle Theme"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          class="control-btn hamburger-btn"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" data-section="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="mobile-nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link" data-section="testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section section">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-up">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Junior Data Analyst &amp; ML Practitioner</span>
+          </div>
+
+          <h1 class="hero-title reveal-up" style="--delay: 0.08s">
+            <span class="hero-greeting" data-i18n="hero.greeting">Hello, I’m</span>
+            <span class="hero-name gradient-text" data-i18n="hero.name">Mohamed Nazeh</span>
+          </h1>
+
+          <p class="hero-subtitle reveal-up" style="--delay: 0.16s" data-i18n="hero.role">
+            Data Analyst &amp; Machine Learning Specialist
+          </p>
+
+          <p class="hero-description reveal-up" style="--delay: 0.24s" data-i18n="hero.description">
+            Turning raw data into actionable insights. Focused on predictive modeling to solve real business challenges. Committed to continuous growth and measurable impact.
+          </p>
+
+          <div class="hero-actions reveal-up" style="--delay: 0.32s">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Explore My Projects</span>
+              <svg class="icon btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span data-i18n="hero.ctaContact">Get In Touch</span>
+            </a>
+          </div>
+
+          <!-- Factual Quick Highlights (Zero invented achievements) -->
+          <div class="hero-highlights reveal-up" style="--delay: 0.4s" aria-label="Core Focus Areas">
+            <div class="highlight-chip">
+              <span class="highlight-value" data-counter="6">6</span>
+              <span class="highlight-label" data-i18n="hero.stat1Label">ML Models Benchmarked</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="highlight-value" data-counter="3">3</span>
+              <span class="highlight-label" data-i18n="hero.stat2Label">End-to-End Case Studies</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="highlight-value">NTI</span>
+              <span class="highlight-label" data-i18n="hero.stat3Label">ML Training 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Abstract Data & ML Visual -->
+        <div class="hero-visual reveal-up" style="--delay: 0.2s" aria-hidden="true">
+          <div class="data-console glass-card">
+            <div class="console-header">
+              <div class="console-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="console-title" data-i18n="hero.consoleTitle">predictive_pipeline.py</span>
+              <span class="console-tag" data-i18n="hero.consoleBadge">Active Model</span>
+            </div>
+
+            <div class="console-chart-area">
+             <img src="assets/profil.jpeg" alt="">
+                </defs>
+                <!-- Grid Lines -->
+                <g stroke="currentColor" stroke-opacity="0.1" stroke-dasharray="4 4">
+                  <line x1="24" y1="45" x2="376" y2="45"/>
+                  <line x1="24" y1="95" x2="376" y2="95"/>
+                  <line x1="24" y1="145" x2="376" y2="145"/>
+                  <line x1="24" y1="195" x2="376" y2="195"/>
+                </g>
+                <!-- Area Under Curve -->
+                <path class="svg-area-pulse" d="M24 172 C75 162, 108 118, 155 126 C202 134, 232 68, 285 78 C328 86, 348 44, 376 38 L376 195 L24 195 Z" fill="url(#curveArea)"/>
+                <!-- Trend Curve -->
+                <path class="svg-line-draw" d="M24 172 C75 162, 108 118, 155 126 C202 134, 232 68, 285 78 C328 86, 348 44, 376 38" stroke="url(#curveStroke)" stroke-width="3" stroke-linecap="round"/>
+                <!-- Scatter Data Points -->
+                <circle class="data-node n1" cx="55" cy="156" r="4.5"/>
+                <circle class="data-node n2" cx="110" cy="130" r="4.5"/>
+                <circle class="data-node n3" cx="155" cy="126" r="5"/>
+                <circle class="data-node n4" cx="215" cy="84" r="4.5"/>
+                <circle class="data-node n5" cx="285" cy="78" r="5"/>
+                <circle class="data-node n6" cx="342" cy="52" r="4.5"/>
+                <circle class="data-node-pulse" cx="376" cy="38" r="7"/>
+                <circle class="data-node n7" cx="376" cy="38" r="4.5"/>
+              </svg>
+            </div>
+
+            <div class="console-metrics">
+              <div class="console-metric">
+                <span class="metric-k" data-i18n="hero.metric1Key">Workflow</span>
+                <span class="metric-v" data-i18n="hero.metric1Val">Clean → EDA → Model</span>
+              </div>
+              <div class="console-metric">
+                <span class="metric-k" data-i18n="hero.metric2Key">Core Stack</span>
+                <span class="metric-v">Python · SQL · Power BI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Auxiliary Pill -->
+          <div class="floating-pill glass-card">
+            <span class="pill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="hero.pillTitle">Predictive Insights</strong>
+              <span data-i18n="hero.pillSub">5-Fold Cross-Validation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text" data-i18n="hero.scrollDown">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="about.tag">Profile</span>
+          <h2 class="section-title" data-i18n="about.title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal-up" data-tilt>
+            <div class="about-quote-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+              </svg>
+            </div>
+            <p class="about-lead" data-i18n-html="about.p1">
+              I’m a <span class="text-highlight">Junior Data Analyst</span> passionate about turning data into insights that support better decisions.
+            </p>
+            <p class="about-body" data-i18n-html="about.p2">
+              I’m developing my skills in <span class="kw-badge">Python</span>, <span class="kw-badge">SQL</span>, <span class="kw-badge">Data Visualization</span>, and <span class="kw-badge">Machine Learning</span> through hands-on projects that solve real-world problems.
+            </p>
+
+            <!-- Small Decorative Animated Data Bars -->
+            <div class="about-mini-viz" aria-hidden="true">
+              <div class="mini-viz-header">
+                <span data-i18n="about.vizLabel">Analytical Pipeline</span>
+                <span class="mono-pill">EDA → Insights</span>
+              </div>
+              <div class="mini-bars">
+                <div class="mini-bar" style="--h: 58%; --d: 0s;"><span>Clean</span></div>
+                <div class="mini-bar" style="--h: 76%; --d: 0.12s;"><span>Query</span></div>
+                <div class="mini-bar" style="--h: 92%; --d: 0.24s;"><span>Visual</span></div>
+                <div class="mini-bar" style="--h: 84%; --d: 0.36s;"><span>Model</span></div>
+                <div class="mini-bar" style="--h: 96%; --d: 0.48s;"><span>Impact</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Abstract Data Analysis Illustration -->
+          <div class="about-visual reveal-up" style="--delay: 0.14s" aria-hidden="true">
+            <div class="abstract-data-card glass-card">
+              <svg class="about-svg" viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="ringGrad" x1="80" y1="50" x2="340" y2="290" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#AACDDC"/>
+                    <stop offset="100%" stop-color="#60A5FA"/>
+                  </linearGradient>
+                </defs>
+                <!-- Orbit Rings -->
+                <circle cx="210" cy="170" r="122" stroke="url(#ringGrad)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6" class="orbit-spin-slow"/>
+                <circle cx="210" cy="170" r="84" stroke="var(--accent-highlight)" stroke-opacity="0.32" stroke-width="1.5" class="orbit-spin-reverse"/>
+
+                <!-- Network Connections -->
+                <g stroke="var(--accent-highlight)" stroke-opacity="0.4" stroke-width="1.6">
+                  <line x1="210" y1="170" x2="112" y2="96"/>
+                  <line x1="210" y1="170" x2="316" y2="104"/>
+                  <line x1="210" y1="170" x2="308" y2="244"/>
+                  <line x1="210" y1="170" x2="114" y2="242"/>
+                </g>
+
+                <!-- Center Core -->
+                <circle cx="210" cy="170" r="36" fill="var(--bg-secondary)" stroke="url(#ringGrad)" stroke-width="2.5"/>
+                <path d="M196 176 L204 164 L212 172 L224 156" stroke="var(--accent-highlight)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="224" cy="156" r="3" fill="#AACDDC"/>
+
+                <!-- Satellite Nodes -->
+                <g class="sat-node">
+                  <rect x="74" y="72" width="76" height="40" rx="10" fill="var(--bg-secondary)" stroke="var(--border-subtle)"/>
+                  <text x="112" y="96" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Python</text>
+                </g>
+                <g class="sat-node">
+                  <rect x="278" y="80" width="76" height="40" rx="10" fill="var(--bg-secondary)" stroke="var(--border-subtle)"/>
+                  <text x="316" y="104" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">SQL</text>
+                </g>
+                <g class="sat-node">
+                  <rect x="266" y="226" width="84" height="40" rx="10" fill="var(--bg-secondary)" stroke="var(--border-subtle)"/>
+                  <text x="308" y="250" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">ML Models</text>
+                </g>
+                <g class="sat-node">
+                  <rect x="72" y="224" width="84" height="40" rx="10" fill="var(--bg-secondary)" stroke="var(--border-subtle)"/>
+                  <text x="114" y="248" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">BI &amp; Viz</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="education-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="education.tag">Academic Background</span>
+          <h2 class="section-title" data-i18n="education.title">Education</h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          <article class="edu-card glass-card reveal-up" data-tilt>
+            <div class="edu-visual-col" aria-hidden="true">
+              <div class="edu-crest">
+                <svg class="crest-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div class="edu-graduation-graphic">
+                <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 64H108" stroke="currentColor" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+                  <rect x="22" y="34" width="14" height="30" rx="3" fill="var(--accent-highlight)" fill-opacity="0.25"/>
+                  <rect x="44" y="24" width="14" height="40" rx="3" fill="var(--accent-highlight)" fill-opacity="0.45"/>
+                  <rect x="66" y="16" width="14" height="48" rx="3" fill="var(--accent-highlight)" fill-opacity="0.7"/>
+                  <rect x="88" y="8" width="14" height="56" rx="3" fill="var(--accent-highlight)"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="edu-content-col">
+              <div class="edu-meta-row">
+                <span class="institution-badge">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="m12 2 9 5H3l9-5Z"/>
+                  </svg>
+                  <span data-i18n="education.university">Zagazig University</span>
+                </span>
+                <span class="grade-badge">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                  </svg>
+                  <span data-i18n="education.gradeLabel">Grade:</span>
+                  <strong data-i18n="education.gradeValue">Very Good</strong>
+                </span>
+              </div>
+
+              <h3 class="edu-degree" data-i18n="education.degree">
+                Bachelor’s Degree in Computers and Information
+              </h3>
+
+              <p class="edu-description" data-i18n="education.description">
+                Comprehensive education in computer science and information systems, combining strong technical foundations in programming and data management with practical skills in data analysis and Machine Learning.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE SECTION -->
+    <section id="experience" class="experience-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="experience.tag">Professional Training</span>
+          <h2 class="section-title" data-i18n="experience.title">Experience</h2>
+        </div>
+
+        <div class="vertical-timeline">
+          <div class="timeline-track" aria-hidden="true"></div>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+            </div>
+
+            <div class="exp-card glass-card" data-tilt>
+              <div class="exp-header">
+                <div class="exp-title-group">
+                  <span class="exp-year-badge" data-i18n="experience.year">2026</span>
+                  <h3 class="exp-role" data-i18n="experience.position">
+                    Machine Learning for Data Analysis Trainee
+                  </h3>
+                </div>
+                <div class="exp-org-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4Z"/>
+                    <path d="M12 12v4"/><path d="M10 14h4"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="exp-org">
+                <strong class="exp-org-name" data-i18n="experience.organization">National Telecommunication Institute (NTI)</strong>
+                <span class="exp-org-sub" data-i18n="experience.ministry">Ministry of Communications and Information Technology, Egypt</span>
+              </div>
+
+              <ul class="exp-list" role="list">
+                <li>
+                  <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span data-i18n="experience.bullet1">Completed a training program focused on applying Machine Learning to data analysis.</span>
+                </li>
+                <li>
+                  <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span data-i18n="experience.bullet2">Practiced data cleaning, exploratory analysis, and data visualization.</span>
+                </li>
+                <li>
+                  <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span data-i18n="experience.bullet3">Built and evaluated predictive models to extract insights from data.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS SECTION -->
+    <section id="skills" class="skills-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="skills.tag">Capabilities</span>
+          <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Category A: Data Analysis & Visualization -->
+          <div class="skill-category glass-card reveal-up">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>
+                </svg>
+              </span>
+              <h3 class="category-title" data-i18n="skills.catA">Data Analysis &amp; Visualization</h3>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.dataAnalysis">Data Analysis</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.dataCleaning">Data Cleaning</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.dataPreprocessing">Data Preprocessing</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.dataVisualization">Data Visualization</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon skill-icon--brand" aria-hidden="true">
+                  <!-- Power BI bars -->
+                  <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="13" width="4" height="8" rx="1" opacity="0.65"/><rect x="10" y="9" width="4" height="12" rx="1" opacity="0.85"/><rect x="16" y="4" width="4" height="17" rx="1"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.powerBi">Power BI</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <!-- Excel sheet icon -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/><path d="m13 13 4 4"/><path d="m17 13-4 4"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.excel">Microsoft Excel</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <!-- Tableau-inspired crosshairs -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2v6M12 16v6M2 12h6M16 12h6M6 6v4M4 8h4M18 6v4M16 8h4M6 14v4M4 16h4M18 14v4M16 16h4"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.tableau">Tableau</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category B: Programming Languages & Databases -->
+          <div class="skill-category glass-card reveal-up" style="--delay: 0.08s">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </span>
+              <h3 class="category-title" data-i18n="skills.catB">Programming Languages &amp; Databases</h3>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <!-- Python -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3 0-4 1.3-4 3.5V9h5v1H7c-2.2 0-4 1.4-4 4s1.8 4 4 4h1.5v-2.2c0-1.9 1.5-3.3 3.5-3.3h4c1.7 0 3-1.3 3-3V6.5C19 4.3 17 3 12 3Z"/><path d="M12 21c3 0 4-1.3 4-3.5V15h-5v-1h6c2.2 0 4-1.4 4-4s-1.8-4-4-4h-1.5v2.2c0 1.9-1.5 3.3-3.5 3.3H8c-1.7 0-3 1.3-3 3v3.5C5 19.7 7 21 12 21Z"/><circle cx="10.5" cy="6" r="0.8" fill="currentColor"/><circle cx="13.5" cy="18" r="0.8" fill="currentColor"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.python">Python</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <!-- SQL Database -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.sql">SQL</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <!-- C++ Hexagon -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M10 10a2.5 2.5 0 1 0 0 4"/><path d="M13.5 12h3M15 10.5v3"/><path d="M17.5 12h2M18.5 11v2"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.cpp">C++</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category C: Computer Science Fundamentals -->
+          <div class="skill-category glass-card reveal-up" style="--delay: 0.16s">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/>
+                </svg>
+              </span>
+              <h3 class="category-title" data-i18n="skills.catC">Computer Science Fundamentals</h3>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.oop">Object-Oriented Programming (OOP)</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.dataStructures">Data Structures</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.algorithms">Algorithms</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.problemSolving">Problem Solving</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.cleanCode">Clean Code</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category D: Machine Learning -->
+          <div class="skill-category glass-card reveal-up" style="--delay: 0.24s">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/>
+                  <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/>
+                  <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/>
+                </svg>
+              </span>
+              <h3 class="category-title" data-i18n="skills.catD">Machine Learning</h3>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="13" r="2"/><path d="M12 7v4"/><path d="m10.5 14.5-4 3"/><path d="m13.5 14.5 4 3"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.mlFundamentals">Machine Learning Fundamentals</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 3v18h18"/><path d="m7 15 4-4 4 3 5-7"/><circle cx="20" cy="7" r="1.5" fill="currentColor"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.predictiveModeling">Predictive Modeling</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/><circle cx="18" cy="4" r="1.5" fill="currentColor"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.modelEvaluation">Model Evaluation</span>
+              </div>
+              <div class="skill-chip">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                </span>
+                <span class="skill-name" data-i18n="skills.items.mlPreprocessing">Data Preprocessing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="projects.tag">Portfolio Showcase</span>
+          <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Rendered dynamically from js/projects.js for full bilingual + modal support -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TESTIMONIALS SECTION -->
+    <section id="testimonials" class="testimonials-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="testimonials.tag">Feedback &amp; Reviews</span>
+          <h2 class="section-title" data-i18n="testimonials.title">Client Testimonials</h2>
+          <p class="section-subtitle" data-i18n="testimonials.subtitle">
+            Approved client and collaborator feedback, alongside a moderated submission portal.
+          </p>
+        </div>
+
+        <div class="testimonials-layout">
+          <!-- Public Approved Testimonials Display -->
+          <div class="testimonials-showcase reveal-up">
+            <div class="showcase-header">
+              <h3 class="showcase-title" data-i18n="testimonials.publicTitle">Verified Testimonials</h3>
+              <div class="carousel-controls" id="testimonial-controls">
+                <button type="button" class="icon-btn" id="prev-testimonial" aria-label="Previous testimonial">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button type="button" class="icon-btn" id="next-testimonial" aria-label="Next testimonial">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div id="testimonials-feed" class="testimonials-feed" aria-live="polite">
+              <!-- Populated by js/testimonials.js -->
+            </div>
+          </div>
+
+          <!-- Testimonial Submission Form -->
+          <div class="testimonial-form-card glass-card reveal-up" style="--delay: 0.12s">
+            <div class="form-card-header">
+              <h3 data-i18n="testimonials.formTitle">Share Your Feedback</h3>
+              <p data-i18n="testimonials.formNote">
+                All submissions are reviewed before being published.
+              </p>
+            </div>
+
+            <!-- Backend Configuration Status Banner (shown when Supabase is not configured yet) -->
+            <div id="backend-status-banner" class="backend-notice" hidden></div>
+
+            <form id="testimonial-form" class="testimonial-form" novalidate>
+              <div class="form-group">
+                <label for="testimonial-name" class="form-label" data-i18n="testimonials.labelName">Full Name</label>
+                <input
+                  type="text"
+                  id="testimonial-name"
+                  name="full_name"
+                  class="form-input"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  maxlength="100"
+                  placeholder="Enter your full name"
+                  data-i18n-placeholder="testimonials.placeholderName"
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="testimonial-email" class="form-label" data-i18n="testimonials.labelEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="testimonial-email"
+                  name="email"
+                  class="form-input"
+                  autocomplete="email"
+                  required
+                  maxlength="150"
+                  placeholder="you@example.com"
+                  data-i18n-placeholder="testimonials.placeholderEmail"
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="testimonial-message" class="form-label" data-i18n="testimonials.labelMessage">Feedback / Testimonial Message</label>
+                <textarea
+                  id="testimonial-message"
+                  name="message"
+                  class="form-input form-textarea"
+                  rows="4"
+                  required
+                  minlength="10"
+                  maxlength="1000"
+                  placeholder="Share your experience working with Mohamed..."
+                  data-i18n-placeholder="testimonials.placeholderMessage"
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" id="testimonial-submit" class="btn btn-primary btn-full">
+                  <span class="btn-label" data-i18n="testimonials.submitBtn">Submit Testimonial</span>
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                </button>
+              </div>
+            </form>
+
+            <div class="admin-portal-link-row">
+              <a href="admin.html" class="admin-link">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+                <span data-i18n="testimonials.adminLink">Admin Moderation Dashboard</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SERVICES SECTION -->
+    <section id="services" class="services-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="services.tag">What I Offer</span>
+          <h2 class="section-title" data-i18n="services.title">My Services</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Data Analysis -->
+          <article class="service-card glass-card reveal-up" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/><path d="M11 8v6"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1.title">Data Analysis</h3>
+            <p class="service-desc" data-i18n="services.s1.desc">Extracting meaningful insights from structured datasets.</p>
+            <a href="#contact" class="service-cta" data-service-cta="Data Analysis">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- 2. Data Cleaning & Preprocessing -->
+          <article class="service-card glass-card reveal-up" style="--delay: 0.05s" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2.title">Data Cleaning &amp; Preprocessing</h3>
+            <p class="service-desc" data-i18n="services.s2.desc">Preparing reliable and high-quality datasets for analysis.</p>
+            <a href="#contact" class="service-cta" data-service-cta="Data Cleaning & Preprocessing">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- 3. Data Visualization -->
+          <article class="service-card glass-card reveal-up" style="--delay: 0.1s" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3.title">Data Visualization</h3>
+            <p class="service-desc" data-i18n="services.s3.desc">Transforming complex data into clear visual insights.</p>
+            <a href="#contact" class="service-cta" data-service-cta="Data Visualization">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- 4. Dashboard Design (Power BI & Excel) -->
+          <article class="service-card glass-card reveal-up" style="--delay: 0.15s" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s4.title">Dashboard Design (Power BI &amp; Excel)</h3>
+            <p class="service-desc" data-i18n="services.s4.desc">Building interactive dashboards for business monitoring.</p>
+            <a href="#contact" class="service-cta" data-service-cta="Dashboard Design (Power BI & Excel)">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- 5. KPI Reporting -->
+          <article class="service-card glass-card reveal-up" style="--delay: 0.2s" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s5.title">KPI Reporting</h3>
+            <p class="service-desc" data-i18n="services.s5.desc">Tracking and analyzing key performance indicators.</p>
+            <a href="#contact" class="service-cta" data-service-cta="KPI Reporting">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- 6. Sales & Business Performance Analysis -->
+          <article class="service-card glass-card reveal-up" style="--delay: 0.25s" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s6.title">Sales &amp; Business Performance Analysis</h3>
+            <p class="service-desc" data-i18n="services.s6.desc">Identifying trends and opportunities for business improvement.</p>
+            <a href="#contact" class="service-cta" data-service-cta="Sales & Business Performance Analysis">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- 7. Machine Learning Models -->
+          <article class="service-card glass-card reveal-up" style="--delay: 0.3s" data-tilt>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="services.s7.title">Machine Learning Models</h3>
+            <p class="service-desc" data-i18n="services.s7.desc">Developing predictive models to support data-driven decisions.</p>
+            <a href="#contact" class="service-cta" data-service-cta="Machine Learning Models">
+              <span data-i18n="services.cta">Discuss a Project</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="contact.tag">Get In Touch</span>
+          <h2 class="section-title" data-i18n="contact.title">Let’s Work Together</h2>
+          <p class="section-subtitle contact-intro" data-i18n="contact.description">
+            Have a project in mind or need help turning your data into meaningful insights? Feel free to reach out. I’d be happy to connect and discuss how we can work together.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Email Card -->
+          <article class="contact-card glass-card reveal-up" data-tilt>
+            <div class="contact-icon contact-icon--email" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <h3 class="contact-card-title" data-i18n="contact.emailLabel">Email</h3>
+              <a href="mailto:mohamednazehelkholy@gmail.com" class="contact-value" id="contact-email-link">
+                mohamednazehelkholy@gmail.com
+              </a>
+              <div class="contact-card-actions">
+                <a href="mailto:mohamednazehelkholy@gmail.com?subject=Project%20Inquiry%20-%20Mohamed%20Nazeh" class="btn btn-primary btn-sm" id="email-cta-btn">
+                  <span data-i18n="contact.emailCta">Send an Email</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" id="copy-email-btn" data-email="mohamednazehelkholy@gmail.com">
+                  <span data-i18n="contact.copyEmail">Copy</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- WhatsApp Card -->
+          <article class="contact-card glass-card reveal-up" style="--delay: 0.1s" data-tilt>
+            <div class="contact-icon contact-icon--whatsapp" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
+                <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <h3 class="contact-card-title" data-i18n="contact.whatsappLabel">WhatsApp</h3>
+              <a
+                href="https://wa.me/201007618705?text=Hello%20Mohamed%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20data%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-value"
+                id="whatsapp-link"
+                dir="ltr"
+              >
+                +20 100 761 8705
+              </a>
+              <p class="contact-hint" data-i18n="contact.whatsappHint">Local (Egypt): 01007618705</p>
+              <div class="contact-card-actions">
+                <a
+                  href="https://wa.me/201007618705?text=Hello%20Mohamed%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20data%20project."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                  id="whatsapp-cta-btn"
+                >
+                  <span data-i18n="contact.whatsappCta">Chat on WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-name" data-i18n="brand.name">Mohamed Nazeh</span>
+        <span class="footer-tagline" data-i18n="footer.tagline">Data Analyst &amp; Machine Learning Specialist</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="admin.html" data-i18n="footer.admin">Admin</a>
+      </div>
+      <p class="footer-copy" data-i18n="footer.copyright">
+        © 2026 Mohamed Nazeh. Crafted with precision and clean code.
+      </p>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    hidden
+  >
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div id="modal-body" class="modal-body">
+        <!-- Populated dynamically by js/projects.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (ordered cleanly with defer) -->
+  <script src="js/supabase-config.js" defer></script>
+  <script src="js/language.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/testimonials.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

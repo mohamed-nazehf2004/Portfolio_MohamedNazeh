@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Animations & Micro-Interactions
+   ========================================================================== */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes scrollWheel {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  75% {
+    opacity: 0;
+    transform: translateY(11px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.45;
+  }
+  70% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+}
+
+@keyframes drawLine {
+  from {
+    stroke-dashoffset: 480;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes orbitSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes barGrow {
+  from {
+    transform: scaleY(0.15);
+    opacity: 0.3;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ambient Orbs */
+.ambient-orb--1 {
+  animation: floatOrb 16s ease-in-out infinite;
+}
+
+.ambient-orb--2 {
+  animation: floatOrb 20s ease-in-out infinite reverse;
+}
+
+/* Hero Visual Animations */
+.floating-pill {
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+.scroll-wheel {
+  animation: scrollWheel 1.9s ease-in-out infinite;
+}
+
+.svg-line-draw {
+  stroke-dasharray: 480;
+  stroke-dashoffset: 480;
+  animation: drawLine 2.1s var(--ease-out) forwards 0.3s;
+}
+
+.data-node-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulseRing 2.4s ease-out infinite;
+}
+
+/* About Illustration */
+.orbit-spin-slow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: orbitSlow 38s linear infinite;
+}
+
+.orbit-spin-reverse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: orbitReverse 26s linear infinite;
+}
+
+.mini-bar {
+  transform-origin: bottom;
+  animation: barGrow 1s var(--ease-out) backwards;
+  animation-delay: var(--d, 0s);
+}
+
+/* Scroll Reveal System */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.65s var(--ease-out),
+    transform 0.65s var(--ease-out);
+  transition-delay: var(--delay, 0s);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle Card Tilt (enabled via JS on hover-capable desktops) */
+[data-tilt] {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+  }
+
+  .svg-line-draw {
+    stroke-dashoffset: 0;
+  }
+}

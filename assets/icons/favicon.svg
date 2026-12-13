@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#010736"/>
+      <stop offset="100%" stop-color="#22396F"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#AACDDC"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#81A6C6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Data pulse & MN monogram -->
+  <path d="M14 44V20L24 34L34 20V44" stroke="url(#accentGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 44V20L52 44V20" stroke="#F3E3D0" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="34" r="2.6" fill="#AACDDC"/>
+  <circle cx="52" cy="20" r="2.6" fill="#60A5FA"/>
+</svg>
