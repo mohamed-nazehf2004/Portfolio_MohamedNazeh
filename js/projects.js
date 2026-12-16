@@ -157,9 +157,22 @@
     return typeof url === 'string' && /^https?:\/\/.+/i.test(url.trim());
   }
 
+  // Keeps the "I have developed N projects" sentence in About in sync with the PROJECTS list
+  function updateProjectCount() {
+    var total = PROJECTS.length;
+    document.querySelectorAll('[data-project-count]').forEach(function (el) {
+      el.textContent = total;
+    });
+    document.querySelectorAll('[data-project-noun]').forEach(function (el) {
+      el.textContent = total === 1 ? 'project' : 'projects';
+    });
+  }
+
   function renderProjects() {
     var grid = document.getElementById('projects-grid');
     if (!grid || !window.PortfolioI18n) return;
+
+    updateProjectCount();
 
     var lang = window.PortfolioI18n.getLang();
     var t = window.PortfolioI18n.t;

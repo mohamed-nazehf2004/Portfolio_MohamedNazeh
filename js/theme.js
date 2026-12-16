@@ -24,7 +24,7 @@
 
     var metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute('content', isLight ? '#F3E3D0' : '#010736');
+      metaTheme.setAttribute('content', isLight ? '#EAF1F9' : '#010736');
     }
   }
 

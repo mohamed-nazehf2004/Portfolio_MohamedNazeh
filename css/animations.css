@@ -115,8 +115,34 @@
 }
 
 /* Hero Visual Animations */
-.floating-pill {
-  animation: floatGentle 5s ease-in-out infinite;
+.portrait-ring {
+  animation: portraitSpin 16s linear infinite;
+}
+
+.portrait-orbit {
+  animation: portraitSpin 11s linear infinite;
+}
+
+.portrait-glow {
+  animation: portraitGlow 6s ease-in-out infinite;
+}
+
+@keyframes portraitSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes portraitGlow {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
 }
 
 .scroll-wheel {

@@ -138,3 +138,39 @@
     initContactHelpers();
   });
 })();
+
+/**
+ * Hero role: typewriter effect.
+ * Types the text once, then leaves a blinking cursor. Respects "reduced motion".
+ */
+(function () {
+  'use strict';
+
+  var TYPE_SPEED = 70;   // ms per character
+  var START_DELAY = 700; // ms before typing starts
+
+  function initTyping() {
+    var el = document.getElementById('typing-text');
+    if (!el) return;
+
+    var text = el.getAttribute('data-typing') || el.textContent;
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) {
+      el.textContent = text;
+      return;
+    }
+
+    el.textContent = '';
+    var i = 0;
+    function typeNext() {
+      i += 1;
+      el.textContent = text.slice(0, i);
+      if (i < text.length) {
+        setTimeout(typeNext, TYPE_SPEED + Math.random() * 40);
+      }
+    }
+    setTimeout(typeNext, START_DELAY);
+  }
+
+  document.addEventListener('DOMContentLoaded', initTyping);
+})();

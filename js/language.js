@@ -1,10 +1,8 @@
 /**
- * Bilingual English / Arabic Localization System (LTR / RTL)
- * Persists selected language in localStorage and updates all DOM strings & attributes.
+ * English-only text system.
+ * Applies the strings below to every [data-i18n] / [data-i18n-html] element.
  */
 (function () {
-  var STORAGE_KEY = 'mn_lang';
-
   var TRANSLATIONS = {
     en: {
       a11y: {
@@ -21,19 +19,19 @@
         experience: 'Experience',
         skills: 'Skills',
         projects: 'Projects',
-        testimonials: 'Testimonials',
+        certifications: 'Certifications',
+        testimonials: 'What People Say',
         services: 'Services',
         contact: 'Contact'
       },
       hero: {
-        badge: 'Junior Data Analyst & ML Practitioner',
         greeting: 'Hello, I’m',
         name: 'Mohamed Nazeh',
         role: 'Data Analyst & Machine Learning Specialist',
         description:
-          'Turning raw data into actionable insights. Focused on predictive modeling to solve real business challenges. Committed to continuous growth and measurable impact.',
+          'I analyze data, uncover valuable insights, and build machine learning models to solve real-world business problems and drive smarter, data-driven decisions.',
         ctaProjects: 'Explore My Projects',
-        ctaContact: 'Get In Touch',
+        ctaContact: 'Hire Me',
         stat1Label: 'ML Models Benchmarked',
         stat2Label: 'End-to-End Case Studies',
         stat3Label: 'ML Training 2026',
@@ -49,8 +47,8 @@
       about: {
         tag: 'Profile',
         title: 'About Me',
-        p1: 'I’m a <span class="text-highlight">Junior Data Analyst</span> passionate about turning data into insights that support better decisions.',
-        p2: 'I’m developing my skills in <span class="kw-badge">Python</span>, <span class="kw-badge">SQL</span>, <span class="kw-badge">Data Visualization</span>, and <span class="kw-badge">Machine Learning</span> through hands-on projects that solve real-world problems.',
+        p1: 'I’m <span class="text-highlight">Mohamed Nazeh</span>, a <span class="text-highlight">Data Analyst</span> and <span class="text-highlight">Machine Learning Engineer</span>. I turn raw data into actionable insights and build predictive models that support better business decisions.',
+        p2: 'I have developed <strong class="project-count" data-project-count>3</strong> <span data-project-noun>projects</span> spanning machine learning, business intelligence, and data analytics. Each one is built end to end, from data cleaning and exploratory analysis to modeling and clear, decision-ready visualizations, using <span class="kw-badge">Python</span>, <span class="kw-badge">SQL</span>, <span class="kw-badge">Data Visualization</span>, and <span class="kw-badge">Machine Learning</span>.',
         vizLabel: 'Analytical Pipeline'
       },
       education: {
@@ -116,9 +114,16 @@
         openRepo: 'Open GitHub Repository',
         discussSimilar: 'Discuss Similar Project'
       },
+      certifications: {
+        tag: 'Credentials',
+        title: 'Certifications',
+        empty: 'Certificates will be added here soon.',
+        view: 'View certificate',
+        verify: 'Verify'
+      },
       testimonials: {
         tag: 'Feedback & Reviews',
-        title: 'Client Testimonials',
+        title: 'What People Say',
         subtitle: 'Approved client and collaborator feedback, alongside a moderated submission portal.',
         publicTitle: 'Verified Testimonials',
         formTitle: 'Share Your Feedback',
@@ -237,238 +242,6 @@
         signedInAs: 'Signed in as:',
         loginError: 'Invalid credentials or unauthorized user.'
       }
-    },
-    ar: {
-      a11y: {
-        skipLink: 'الانتقال إلى المحتوى الرئيسي'
-      },
-      brand: {
-        name: 'محمد نزيه',
-        role: 'تحليل البيانات وتعلم الآلة'
-      },
-      nav: {
-        home: 'الرئيسية',
-        about: 'نبذة عني',
-        education: 'التعليم',
-        experience: 'الخبرة',
-        skills: 'المهارات',
-        projects: 'المشاريع',
-        testimonials: 'آراء العملاء',
-        services: 'الخدمات',
-        contact: 'تواصل معي'
-      },
-      hero: {
-        badge: 'محلل بيانات وممارس تعلم الآلة',
-        greeting: 'مرحباً، أنا',
-        name: 'محمد نزيه',
-        role: 'محلل بيانات ومتخصص في تعلم الآلة',
-        description:
-          'تحويل البيانات الخام إلى رؤى عملية قابلة للتنفيذ. أركز على النمذجة التنبؤية لحل تحديات الأعمال الحقيقية، مع التزام مستمر بالتطور وتحقيق أثر ملموس.',
-        ctaProjects: 'استكشف مشاريعي',
-        ctaContact: 'تواصل معي',
-        stat1Label: 'نماذج تعلم آلة تم تقييمها',
-        stat2Label: 'دراسات حالة متكاملة',
-        stat3Label: 'تدريب تعلم الآلة 2026',
-        consoleTitle: 'predictive_pipeline.py',
-        consoleBadge: 'نموذج نشط',
-        metric1Key: 'سير العمل',
-        metric1Val: 'تنظيف ← استكشاف ← نمذجة',
-        metric2Key: 'الأدوات الأساسية',
-        pillTitle: 'رؤى تنبؤية',
-        pillSub: 'التحقق المتقاطع 5-Fold CV',
-        scrollDown: 'مرر للأسفل للاستكشاف'
-      },
-      about: {
-        tag: 'نبذة شخصية',
-        title: 'نبذة عني',
-        p1: 'أنا <span class="text-highlight">محلل بيانات مبتدئ</span> شغوف بتحويل البيانات إلى رؤى واضحة تدعم اتخاذ قرارات أفضل.',
-        p2: 'أطوّر مهاراتي في <span class="kw-badge">Python</span> و<span class="kw-badge">SQL</span> و<span class="kw-badge">تصور البيانات</span> و<span class="kw-badge">تعلم الآلة</span> من خلال مشاريع عملية تعالج مشكلات واقعية.',
-        vizLabel: 'مسار تحليل البيانات'
-      },
-      education: {
-        tag: 'المؤهل الأكاديمي',
-        title: 'التعليم',
-        university: 'جامعة الزقازيق',
-        gradeLabel: 'التقدير:',
-        gradeValue: 'جيد جداً',
-        degree: 'بكالوريوس الحاسبات والمعلومات',
-        description:
-          'تعليم شامل في علوم الحاسب ونظم المعلومات، يجمع بين الأسس التقنية القوية في البرمجة وإدارة البيانات والمهارات العملية في تحليل البيانات وتعلم الآلة.'
-      },
-      experience: {
-        tag: 'التدريب المهني',
-        title: 'الخبرة والتدريب',
-        year: '2026',
-        position: 'متدرب تعلم الآلة لتحليل البيانات',
-        organization: 'المعهد القومي للاتصالات (NTI)',
-        ministry: 'وزارة الاتصالات وتكنولوجيا المعلومات، مصر',
-        bullet1: 'إتمام برنامج تدريبي متخصص في تطبيق تقنيات تعلم الآلة على تحليل البيانات.',
-        bullet2: 'التطبيق العملي على تنظيف البيانات والتحليل الاستكشافي وتصور البيانات.',
-        bullet3: 'بناء وتقييم نماذج تنبؤية لاستخراج رؤى دقيقة من البيانات.'
-      },
-      skills: {
-        tag: 'القدرات التقنية',
-        title: 'المهارات التقنية',
-        catA: 'تحليل البيانات وتصورها',
-        catB: 'لغات البرمجة وقواعد البيانات',
-        catC: 'أساسيات علوم الحاسب',
-        catD: 'تعلم الآلة',
-        items: {
-          dataAnalysis: 'تحليل البيانات',
-          dataCleaning: 'تنظيف البيانات',
-          dataPreprocessing: 'معالجة البيانات المسبقة',
-          dataVisualization: 'تصور البيانات',
-          powerBi: 'Power BI',
-          excel: 'Microsoft Excel',
-          tableau: 'Tableau',
-          python: 'Python',
-          sql: 'SQL',
-          cpp: 'C++',
-          oop: 'البرمجة كائنية التوجه (OOP)',
-          dataStructures: 'هياكل البيانات',
-          algorithms: 'الخوارزميات',
-          problemSolving: 'حل المشكلات',
-          cleanCode: 'كتابة كود نظيف (Clean Code)',
-          mlFundamentals: 'أساسيات تعلم الآلة',
-          predictiveModeling: 'النمذجة التنبؤية',
-          modelEvaluation: 'تقييم النماذج',
-          mlPreprocessing: 'تجهيز البيانات للنماذج'
-        }
-      },
-      projects: {
-        tag: 'معرض الأعمال',
-        title: 'أبرز المشاريع',
-        viewBtn: 'عرض التفاصيل',
-        githubBtn: 'GitHub',
-        repoPendingLabel: 'GitHub (رابط قيد الإضافة)',
-        modalOverview: 'نظرة عامة على المشروع',
-        modalTech: 'التقنيات والأدوات المستخدمة',
-        modalHighlights: 'أبرز المخرجات التحليلية',
-        modalRepoNotice: 'رابط المستودع جاهز للإضافة في ملف js/projects.js.',
-        openRepo: 'فتح مستودع GitHub',
-        discussSimilar: 'ناقش مشروعاً مشابهاً'
-      },
-      testimonials: {
-        tag: 'التقييمات والآراء',
-        title: 'آراء العملاء',
-        subtitle: 'تقييمات العملاء والمتعاونين المعتمدة، مع بوابة لإرسال التقييمات ومراجعتها.',
-        publicTitle: 'التقييمات المعتمدة',
-        formTitle: 'شاركني رأيك',
-        formNote: 'تتم مراجعة جميع التقييمات قبل نشرها على الموقع.',
-        labelName: 'الاسم الكامل',
-        placeholderName: 'أدخل اسمك الكامل',
-        labelEmail: 'البريد الإلكتروني',
-        placeholderEmail: 'you@example.com',
-        labelMessage: 'رسالة التقييم / الرأي',
-        placeholderMessage: 'شاركنا تجربتك في العمل مع محمد...',
-        submitBtn: 'إرسال التقييم',
-        submittingBtn: 'جاري الإرسال...',
-        adminLink: 'لوحة تحكم مراجعة التقييمات',
-        backendMissingNotice:
-          'النظام الخلفي غير متصل بعد: لم يتم ضبط بيانات Supabase في ملف js/supabase-config.js. التحقق من الحقول يعمل حالياً، وسيتم حفظ التقييمات وإرسال إشعارات البريد الإلكتروني فور ربط Supabase و Resend (راجع README.md).',
-        emptyPublicConfigured: 'لا توجد تقييمات معتمدة حتى الآن. كن أول من يشارك تقييمه!',
-        emptyPublicUnconfigured:
-          'ستظهر التقييمات المعتمدة هنا تلقائياً فور ربط قاعدة بيانات Supabase.',
-        loadingPublic: 'جاري تحميل التقييمات المعتمدة...',
-        errorLoadPublic: 'تعذر تحميل التقييمات حالياً. يرجى المحاولة لاحقاً.',
-        valNameRequired: 'يرجى إدخال الاسم الكامل.',
-        valNameShort: 'يجب أن لا يقل الاسم عن حرفين.',
-        valEmailRequired: 'يرجى إدخال البريد الإلكتروني.',
-        valEmailInvalid: 'يرجى إدخال بريد إلكتروني صحيح.',
-        valMessageRequired: 'يرجى كتابة رسالة التقييم.',
-        valMessageShort: 'يجب أن لا تقل الرسالة عن 10 أحرف.',
-        submitBlockedUnconfigured:
-          'لا يمكن حفظ التقييم حالياً لأن بيانات Supabase غير مهيأة بعد. يرجى إعداد js/supabase-config.js أولاً (راجع README.md).',
-        submitSuccess:
-          'شكراً لك! تم حفظ تقييمك بحالة «قيد المراجعة» وتم إرسال إشعار بالبريد الإلكتروني للمراجعة.',
-        submitSavedNotifyWarn:
-          'تم حفظ تقييمك بحالة «قيد المراجعة»، ولكن تعذر إرسال الإشعار الفوري بالبريد الإلكتروني.',
-        submitError: 'تعذر إرسال التقييم. يرجى التحقق من الاتصال والمحاولة مرة أخرى.'
-      },
-      services: {
-        tag: 'ما أقدمه',
-        title: 'خدماتي',
-        cta: 'ناقش مشروعاً',
-        s1: {
-          title: 'تحليل البيانات',
-          desc: 'استخراج رؤى ذات قيمة عالية من مجموعات البيانات المنظمة.'
-        },
-        s2: {
-          title: 'تنظيف ومعالجة البيانات',
-          desc: 'تجهيز بيانات موثوقة وعالية الجودة وجاهزة للتحليل الدقيق.'
-        },
-        s3: {
-          title: 'تصور البيانات',
-          desc: 'تحويل البيانات المعقدة إلى رسوم وتصورات بصرية واضحة.'
-        },
-        s4: {
-          title: 'تصميم لوحات المعلومات (Power BI و Excel)',
-          desc: 'بناء لوحات تحكم تفاعلية لمتابعة الأداء ودعم القرارات.'
-        },
-        s5: {
-          title: 'تقارير مؤشرات الأداء (KPI)',
-          desc: 'تتبع وتحليل مؤشرات الأداء الرئيسية لقياس التقدم بدقة.'
-        },
-        s6: {
-          title: 'تحليل المبيعات وأداء الأعمال',
-          desc: 'اكتشاف الاتجاهات والفرص لتحسين الكفاءة والنمو التجاري.'
-        },
-        s7: {
-          title: 'نماذج تعلم الآلة',
-          desc: 'تطوير نماذج تنبؤية لدعم القرارات المبنية على البيانات.'
-        }
-      },
-      contact: {
-        tag: 'تواصل مباشر',
-        title: 'لنعمل معاً',
-        description:
-          'هل لديك مشروع في ذهنك أو تحتاج إلى مساعدة في تحويل بياناتك إلى رؤى مؤثرة؟ لا تتردد في التواصل، يسعدني دائماً مناقشة فرص التعاون.',
-        emailLabel: 'البريد الإلكتروني',
-        emailCta: 'إرسال بريد إلكتروني',
-        copyEmail: 'نسخ',
-        copiedToast: 'تم نسخ البريد الإلكتروني!',
-        whatsappLabel: 'واتساب',
-        whatsappHint: 'الرقم المحلي (مصر): 01007618705',
-        whatsappCta: 'تواصل عبر واتساب',
-        whatsappGreeting:
-          'مرحباً محمد، لقد تصفحت معرض أعمالك وأود مناقشة مشروع في تحليل البيانات أو تعلم الآلة.'
-      },
-      footer: {
-        tagline: 'محلل بيانات ومتخصص في تعلم الآلة',
-        admin: 'لوحة الإدارة',
-        copyright: '© 2026 محمد نزيه. صُمم بدقة وجودة برمجية عالية.'
-      },
-      admin: {
-        portalTag: 'بوابة المراجعة',
-        backToPortfolio: 'العودة إلى الموقع',
-        setupTitle: 'مطلوب تهيئة النظام الخلفي',
-        setupDesc:
-          'لم يتم ضبط بيانات Supabase في ملف js/supabase-config.js بعد. اتبع خطوات الإعداد في ملف README.md لربط مشروع Supabase وتطبيق schema.sql وإنشاء حساب المدير.',
-        returnTestimonials: 'العودة إلى الموقع',
-        loginTitle: 'تسجيل دخول المشرف',
-        loginDesc: 'سجّل الدخول بحساب المدير في Supabase لمراجعة التقييمات المرسلة.',
-        emailLabel: 'البريد الإلكتروني للمشرف',
-        passwordLabel: 'كلمة المرور',
-        signInBtn: 'تسجيل الدخول',
-        dashTitle: 'إدارة ومراجعة التقييمات',
-        refresh: 'تحديث',
-        signOut: 'تسجيل الخروج',
-        statAll: 'الإجمالي',
-        statPending: 'قيد المراجعة',
-        statApproved: 'معتمد',
-        statRejected: 'مرفوض',
-        filterAll: 'الكل',
-        filterPending: 'قيد المراجعة',
-        filterApproved: 'المعتمدة',
-        filterRejected: 'المرفوضة',
-        approve: 'اعتماد',
-        reject: 'رفض',
-        delete: 'حذف',
-        confirmDelete: 'هل تريد حذف هذا التقييم نهائياً؟ لا يمكن التراجع عن هذا الإجراء.',
-        noItems: 'لا توجد تقييمات مطابقة للتصنيف المحدد.',
-        signedInAs: 'تم تسجيل الدخول باسم:',
-        loginError: 'بيانات الدخول غير صحيحة أو الحساب غير مخوّل.'
-      }
     }
   };
 
@@ -479,7 +252,7 @@
   }
 
   function getCurrentLang() {
-    return document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en';
+    return 'en';
   }
 
   function t(key) {
@@ -500,36 +273,22 @@
     if (waCta) waCta.href = waUrl;
   }
 
-  function applyLanguage(lang, persist) {
-    var normalized = lang === 'ar' ? 'ar' : 'en';
-    var dir = normalized === 'ar' ? 'rtl' : 'ltr';
+  function applyLanguage() {
+    var normalized = 'en';
 
-    document.documentElement.setAttribute('lang', normalized);
-    document.documentElement.setAttribute('dir', dir);
+    document.documentElement.setAttribute('lang', 'en');
+    document.documentElement.setAttribute('dir', 'ltr');
 
-    if (persist) {
-      try {
-        localStorage.setItem(STORAGE_KEY, normalized);
-      } catch (e) {}
-    }
-
-    // Update page title cleanly
+    // Update page title
     if (document.body.classList.contains('admin-body')) {
-      document.title =
-        normalized === 'ar'
-          ? 'لوحة إدارة التقييمات | محمد نزيه'
-          : 'Admin Moderation | Mohamed Nazeh Portfolio';
+      document.title = 'Admin Moderation | Mohamed Nazeh Portfolio';
     } else {
-      document.title =
-        normalized === 'ar'
-          ? 'محمد نزيه | محلل بيانات ومتخصص في تعلم الآلة'
-          : 'Mohamed Nazeh | Data Analyst & Machine Learning Specialist';
+      document.title = 'Mohamed Nazeh | Data Analyst & Machine Learning Specialist';
     }
 
     // Text nodes
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var key = el.getAttribute('data-i18n');
-      var val = resolveKey(TRANSLATIONS[normalized], key);
+      var val = resolveKey(TRANSLATIONS[normalized], el.getAttribute('data-i18n'));
       if (typeof val === 'string') {
         el.textContent = val;
       }
@@ -537,8 +296,7 @@
 
     // HTML nodes (for highlighted technical keywords)
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
-      var key = el.getAttribute('data-i18n-html');
-      var val = resolveKey(TRANSLATIONS[normalized], key);
+      var val = resolveKey(TRANSLATIONS[normalized], el.getAttribute('data-i18n-html'));
       if (typeof val === 'string') {
         el.innerHTML = val;
       }
@@ -546,53 +304,25 @@
 
     // Placeholders
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
-      var key = el.getAttribute('data-i18n-placeholder');
-      var val = resolveKey(TRANSLATIONS[normalized], key);
+      var val = resolveKey(TRANSLATIONS[normalized], el.getAttribute('data-i18n-placeholder'));
       if (typeof val === 'string') {
         el.setAttribute('placeholder', val);
       }
     });
 
-    // Language toggle button label & ARIA
-    var langLabel = document.getElementById('lang-label');
-    var langToggle = document.getElementById('lang-toggle');
-    if (langLabel) {
-      langLabel.textContent = normalized === 'ar' ? 'EN' : 'AR';
-    }
-    if (langToggle) {
-      langToggle.setAttribute(
-        'aria-label',
-        normalized === 'ar' ? 'Switch language to English' : 'التبديل إلى اللغة العربية'
-      );
-    }
-
     updateContactLinks(normalized);
-    window.dispatchEvent(new CustomEvent('languagechange', { detail: { lang: normalized, dir: dir } }));
+    window.dispatchEvent(new CustomEvent('languagechange', { detail: { lang: normalized, dir: 'ltr' } }));
   }
 
   function initLanguage() {
-    var saved = null;
-    try {
-      saved = localStorage.getItem(STORAGE_KEY);
-    } catch (e) {}
-
-    var initial = saved === 'ar' || saved === 'en' ? saved : getCurrentLang();
-    applyLanguage(initial, false);
-
-    var toggleBtn = document.getElementById('lang-toggle');
-    if (toggleBtn) {
-      toggleBtn.addEventListener('click', function () {
-        var next = getCurrentLang() === 'en' ? 'ar' : 'en';
-        applyLanguage(next, true);
-      });
-    }
+    applyLanguage();
   }
 
   window.PortfolioI18n = {
     t: t,
     getLang: getCurrentLang,
-    setLang: function (lang) {
-      applyLanguage(lang, true);
+    setLang: function () {
+      applyLanguage();
     }
   };
 

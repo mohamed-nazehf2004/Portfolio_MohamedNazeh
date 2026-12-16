@@ -1,6 +1,6 @@
 # Mohamed Nazeh — Data Analyst & Machine Learning Portfolio
 
-A modern, responsive, bilingual (English / Arabic with full RTL/LTR support) personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** — zero front-end frameworks.
+A modern, responsive, English-language personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** — zero front-end frameworks.
 
 ---
 
@@ -8,10 +8,11 @@ A modern, responsive, bilingual (English / Arabic with full RTL/LTR support) per
 
 ```text
 Mohamed_Nazeh/
-├── index.html                              # Main portfolio (9 sections + project modal)
+├── index.html                              # Main portfolio (sections + project modal)
 ├── admin.html                              # Admin moderation dashboard for testimonials
 ├── README.md                               # Setup & deployment documentation
 ├── assets/
+│   ├── certificates/                       # Put certificate images here
 │   └── icons/
 │       └── favicon.svg                     # Custom MN monogram favicon
 ├── css/
@@ -21,9 +22,10 @@ Mohamed_Nazeh/
 ├── js/
 │   ├── main.js                             # Sticky navbar, scroll progress, drawer, contact helpers
 │   ├── theme.js                            # Dark / Light mode toggle + localStorage
-│   ├── language.js                         # EN / AR translations + RTL/LTR + localStorage
+│   ├── language.js                         # English text strings applied to the page
 │   ├── animations.js                       # Hero network canvas, IntersectionObserver, tilt/glow
 │   ├── projects.js                         # Featured projects data, SVG visuals & details modal
+│   ├── certifications.js                   # Certificates list + cards + image lightbox
 │   ├── testimonials.js                     # Validation, submission, public approved display
 │   ├── admin.js                            # Authenticated admin moderation actions
 │   └── supabase-config.js                  # Public Supabase URL & anon key configuration
@@ -45,6 +47,25 @@ githubUrl: 'https://github.com/your-username/your-repo'
 ```
 
 When `githubUrl` is set, the **GitHub** button automatically appears on both the project card and the project details modal. Leave it as `''` until a repository URL is ready.
+
+---
+
+## Adding Certificates
+
+1. Copy the certificate image into `assets/certificates/`.
+2. Open [`js/certifications.js`](js/certifications.js) and add an object to the `CERTIFICATES` list:
+
+```js
+{
+  title: 'Certificate Name',
+  issuer: 'Issuing Organization',
+  date: 'Jan 2026',
+  image: 'assets/certificates/your-image.jpg',
+  url: '' // optional verification link
+}
+```
+
+Cards appear automatically in the **Certifications** section (after Projects). Click a card to view the full image.
 
 ---
 

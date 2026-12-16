@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
   <title>Mohamed Nazeh | Data Analyst &amp; Machine Learning Specialist</title>
-  <meta name="description" content="Personal portfolio of Mohamed Nazeh, a Junior Data Analyst specializing in Data Analysis, Power BI, Excel, Python, SQL, and Machine Learning." />
+  <meta name="description" content="Personal portfolio of Mohamed Nazeh, a Data Analyst and Machine Learning Engineer specializing in Data Analysis, Power BI, Excel, Python, SQL, and Machine Learning." />
   <meta name="keywords" content="Mohamed Nazeh, Data Analyst, Machine Learning, Power BI, Python, SQL, Portfolio, Zagazig University, NTI" />
   <meta name="author" content="Mohamed Nazeh" />
   <meta name="theme-color" content="#010736" />
@@ -21,28 +21,23 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
 
-  <!-- Google Fonts: Outfit, Inter, Cairo (Arabic), JetBrains Mono -->
+  <!-- Google Fonts: Outfit, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/animations.css" />
   <link rel="stylesheet" href="css/responsive.css" />
 
-  <!-- Prevent theme/language flash on initial load -->
+  <!-- Prevent theme flash on initial load -->
   <script>
     (function () {
       try {
         var savedTheme = localStorage.getItem('mn_theme');
         if (savedTheme === 'light' || savedTheme === 'dark') {
           document.documentElement.setAttribute('data-theme', savedTheme);
-        }
-        var savedLang = localStorage.getItem('mn_lang');
-        if (savedLang === 'ar' || savedLang === 'en') {
-          document.documentElement.setAttribute('lang', savedLang);
-          document.documentElement.setAttribute('dir', savedLang === 'ar' ? 'rtl' : 'ltr');
         }
       } catch (e) {}
     })();
@@ -87,28 +82,13 @@
         <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
         <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
         <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
-        <li><a href="#testimonials" class="nav-link" data-section="testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#testimonials" class="nav-link" data-section="testimonials" data-i18n="nav.testimonials">What People Say</a></li>
         <li><a href="#services" class="nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
         <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
 
       <div class="nav-controls">
-        <!-- Language Toggle -->
-        <button
-          type="button"
-          class="control-btn lang-toggle"
-          id="lang-toggle"
-          aria-label="Switch language to Arabic"
-          title="Switch Language"
-        >
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10"/>
-            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
-            <path d="M2 12h20"/>
-          </svg>
-          <span class="lang-label" id="lang-label">AR</span>
-        </button>
-
         <!-- Theme Toggle -->
         <button
           type="button"
@@ -154,7 +134,8 @@
         <li><a href="#experience" class="mobile-nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
         <li><a href="#skills" class="mobile-nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
         <li><a href="#projects" class="mobile-nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
-        <li><a href="#testimonials" class="mobile-nav-link" data-section="testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#certifications" class="mobile-nav-link" data-section="certifications" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link" data-section="testimonials" data-i18n="nav.testimonials">What People Say</a></li>
         <li><a href="#services" class="mobile-nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
         <li><a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
@@ -168,22 +149,19 @@
 
       <div class="container hero-container">
         <div class="hero-content">
-          <div class="hero-badge reveal-up">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">Junior Data Analyst &amp; ML Practitioner</span>
-          </div>
-
           <h1 class="hero-title reveal-up" style="--delay: 0.08s">
             <span class="hero-greeting" data-i18n="hero.greeting">Hello, I’m</span>
             <span class="hero-name gradient-text" data-i18n="hero.name">Mohamed Nazeh</span>
           </h1>
 
-          <p class="hero-subtitle reveal-up" style="--delay: 0.16s" data-i18n="hero.role">
-            Data Analyst &amp; Machine Learning Specialist
+          <p class="hero-subtitle typing-wrap reveal-up" style="--delay: 0.16s">
+            <span class="typing-ghost" aria-hidden="true">Data Analyst &amp; Machine Learning Specialist</span>
+            <span class="typing-live" aria-hidden="true"><span id="typing-text" data-typing="Data Analyst &amp; Machine Learning Specialist">Data Analyst &amp; Machine Learning Specialist</span><span class="typing-cursor"></span></span>
+            <span class="sr-only">Data Analyst &amp; Machine Learning Specialist</span>
           </p>
 
           <p class="hero-description reveal-up" style="--delay: 0.24s" data-i18n="hero.description">
-            Turning raw data into actionable insights. Focused on predictive modeling to solve real business challenges. Committed to continuous growth and measurable impact.
+            I analyze data, uncover valuable insights, and build machine learning models to solve real-world business problems and drive smarter, data-driven decisions.
           </p>
 
           <div class="hero-actions reveal-up" style="--delay: 0.32s">
@@ -193,11 +171,25 @@
                 <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
               </svg>
             </a>
-            <a href="#contact" class="btn btn-secondary">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            <a href="#contact" class="btn btn-hire">
+              <span data-i18n="hero.ctaContact">Hire Me</span>
+              <svg class="icon btn-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/>
               </svg>
-              <span data-i18n="hero.ctaContact">Get In Touch</span>
+            </a>
+          </div>
+
+          <!-- Social Links (open in a new tab) -->
+          <div class="hero-socials reveal-up" style="--delay: 0.36s" aria-label="Social profiles">
+            <a href="https://linkedin.com/in/mohamed-nazeh-elkholy" class="social-btn social-btn--linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/>
+              </svg>
+            </a>
+            <a href="https://github.com/mohamed-nazehf2004" class="social-btn social-btn--github" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.26.8-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.19.7.8.58A12 12 0 0 0 12 .3Z"/>
+              </svg>
             </a>
           </div>
 
@@ -218,65 +210,14 @@
           </div>
         </div>
 
-        <!-- Abstract Data & ML Visual -->
-        <div class="hero-visual reveal-up" style="--delay: 0.2s" aria-hidden="true">
-          <div class="data-console glass-card">
-            <div class="console-header">
-              <div class="console-dots">
-                <span></span><span></span><span></span>
-              </div>
-              <span class="console-title" data-i18n="hero.consoleTitle">predictive_pipeline.py</span>
-              <span class="console-tag" data-i18n="hero.consoleBadge">Active Model</span>
-            </div>
-
-            <div class="console-chart-area">
-             <img src="assets/profil.jpeg" alt="">
-                </defs>
-                <!-- Grid Lines -->
-                <g stroke="currentColor" stroke-opacity="0.1" stroke-dasharray="4 4">
-                  <line x1="24" y1="45" x2="376" y2="45"/>
-                  <line x1="24" y1="95" x2="376" y2="95"/>
-                  <line x1="24" y1="145" x2="376" y2="145"/>
-                  <line x1="24" y1="195" x2="376" y2="195"/>
-                </g>
-                <!-- Area Under Curve -->
-                <path class="svg-area-pulse" d="M24 172 C75 162, 108 118, 155 126 C202 134, 232 68, 285 78 C328 86, 348 44, 376 38 L376 195 L24 195 Z" fill="url(#curveArea)"/>
-                <!-- Trend Curve -->
-                <path class="svg-line-draw" d="M24 172 C75 162, 108 118, 155 126 C202 134, 232 68, 285 78 C328 86, 348 44, 376 38" stroke="url(#curveStroke)" stroke-width="3" stroke-linecap="round"/>
-                <!-- Scatter Data Points -->
-                <circle class="data-node n1" cx="55" cy="156" r="4.5"/>
-                <circle class="data-node n2" cx="110" cy="130" r="4.5"/>
-                <circle class="data-node n3" cx="155" cy="126" r="5"/>
-                <circle class="data-node n4" cx="215" cy="84" r="4.5"/>
-                <circle class="data-node n5" cx="285" cy="78" r="5"/>
-                <circle class="data-node n6" cx="342" cy="52" r="4.5"/>
-                <circle class="data-node-pulse" cx="376" cy="38" r="7"/>
-                <circle class="data-node n7" cx="376" cy="38" r="4.5"/>
-              </svg>
-            </div>
-
-            <div class="console-metrics">
-              <div class="console-metric">
-                <span class="metric-k" data-i18n="hero.metric1Key">Workflow</span>
-                <span class="metric-v" data-i18n="hero.metric1Val">Clean → EDA → Model</span>
-              </div>
-              <div class="console-metric">
-                <span class="metric-k" data-i18n="hero.metric2Key">Core Stack</span>
-                <span class="metric-v">Python · SQL · Power BI</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Floating Auxiliary Pill -->
-          <div class="floating-pill glass-card">
-            <span class="pill-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>
-              </svg>
-            </span>
-            <div>
-              <strong data-i18n="hero.pillTitle">Predictive Insights</strong>
-              <span data-i18n="hero.pillSub">5-Fold Cross-Validation</span>
+        <!-- Circular Profile Portrait -->
+        <div class="hero-visual reveal-up" style="--delay: 0.2s">
+          <div class="hero-portrait">
+            <span class="portrait-glow" aria-hidden="true"></span>
+            <span class="portrait-ring" aria-hidden="true"></span>
+            <span class="portrait-orbit" aria-hidden="true"><i></i></span>
+            <div class="portrait-photo">
+              <img class="hero-profile-image" src="assets/profil.jpeg" alt="Mohamed Nazeh" width="1066" height="1600">
             </div>
           </div>
         </div>
@@ -307,10 +248,10 @@
               </svg>
             </div>
             <p class="about-lead" data-i18n-html="about.p1">
-              I’m a <span class="text-highlight">Junior Data Analyst</span> passionate about turning data into insights that support better decisions.
+              I’m <span class="text-highlight">Mohamed Nazeh</span>, a <span class="text-highlight">Data Analyst</span> and <span class="text-highlight">Machine Learning Engineer</span>. I turn raw data into actionable insights and build predictive models that support better business decisions.
             </p>
             <p class="about-body" data-i18n-html="about.p2">
-              I’m developing my skills in <span class="kw-badge">Python</span>, <span class="kw-badge">SQL</span>, <span class="kw-badge">Data Visualization</span>, and <span class="kw-badge">Machine Learning</span> through hands-on projects that solve real-world problems.
+              I have developed <strong class="project-count" data-project-count>3</strong> <span data-project-noun>projects</span> spanning machine learning, business intelligence, and data analytics. Each one is built end to end, from data cleaning and exploratory analysis to modeling and clear, decision-ready visualizations, using <span class="kw-badge">Python</span>, <span class="kw-badge">SQL</span>, <span class="kw-badge">Data Visualization</span>, and <span class="kw-badge">Machine Learning</span>.
             </p>
 
             <!-- Small Decorative Animated Data Bars -->
@@ -490,6 +431,48 @@
                 <li>
                   <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
                   <span data-i18n="experience.bullet3">Built and evaluated predictive models to extract insights from data.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+            </div>
+
+            <div class="exp-card glass-card" data-tilt>
+              <div class="exp-header">
+                <div class="exp-title-group">
+                  <h3 class="exp-role">Data Analysis Trainee</h3>
+                </div>
+                <div class="exp-org-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="exp-org">
+                <strong class="exp-org-name">Mazen Academy</strong>
+                <span class="exp-org-sub">Data Analysis Course</span>
+              </div>
+
+              <ul class="exp-list" role="list">
+                <li>
+                  <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Completed a hands-on Data Analysis course at Mazen Academy covering the full analysis workflow.</span>
+                </li>
+                <li>
+                  <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Practiced data cleaning, exploration, and transformation to prepare reliable datasets.</span>
+                </li>
+                <li>
+                  <svg class="list-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Built visualizations and reports that turn raw data into clear, decision-ready insights.</span>
                 </li>
               </ul>
             </div>
@@ -702,12 +685,35 @@
       </div>
     </section>
 
+    <!-- 6.5 CERTIFICATIONS SECTION -->
+    <section id="certifications" class="certifications-section section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag" data-i18n="certifications.tag">Credentials</span>
+          <h2 class="section-title" data-i18n="certifications.title">Certifications</h2>
+        </div>
+
+        <div class="certs-grid" id="certs-grid">
+          <!-- Rendered dynamically from js/certifications.js -->
+        </div>
+        <p class="certs-empty" id="certs-empty" data-i18n="certifications.empty" hidden>Certificates will be added here soon.</p>
+      </div>
+    </section>
+
+    <!-- Certificate Lightbox -->
+    <div class="cert-lightbox" id="cert-lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden>
+      <button type="button" class="cert-lightbox-close" id="cert-lightbox-close" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <img id="cert-lightbox-img" class="cert-lightbox-img" src="" alt="">
+    </div>
+
     <!-- 7. TESTIMONIALS SECTION -->
     <section id="testimonials" class="testimonials-section section">
       <div class="container">
         <div class="section-header reveal-up">
           <span class="section-tag" data-i18n="testimonials.tag">Feedback &amp; Reviews</span>
-          <h2 class="section-title" data-i18n="testimonials.title">Client Testimonials</h2>
+          <h2 class="section-title" data-i18n="testimonials.title">What People Say</h2>
           <p class="section-subtitle" data-i18n="testimonials.subtitle">
             Approved client and collaborator feedback, alongside a moderated submission portal.
           </p>
@@ -1043,6 +1049,7 @@
   <script src="js/language.js" defer></script>
   <script src="js/theme.js" defer></script>
   <script src="js/projects.js" defer></script>
+  <script src="js/certifications.js" defer></script>
   <script src="js/testimonials.js" defer></script>
   <script src="js/animations.js" defer></script>
   <script src="js/main.js" defer></script>
