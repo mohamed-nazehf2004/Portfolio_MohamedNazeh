@@ -2,34 +2,80 @@
  * Certifications section
  * ----------------------------------------------------------------------
  * HOW TO ADD A CERTIFICATE:
- *   1. Put the certificate image inside:  assets/certificates/
- *      (e.g. assets/certificates/google-data-analytics.jpg)
- *   2. Add one new object to the CERTIFICATES list below.
- *   3. Save. The card appears automatically in the Certifications section.
+ *   1. Put the certificate image (JPG/PNG) inside:  assets/certificates/
+ *      and, optionally, the original PDF inside:    assets/certificates/pdf/
+ *   2. Add one new object at the END of the CERTIFICATES list below.
+ *   3. Save. The newest certificate (the LAST one in the list) is shown FIRST.
  *
  * Fields:
  *   title   -> certificate name (required)
  *   issuer  -> organization that issued it (optional)
  *   date    -> e.g. 'Jan 2026' (optional)
  *   image   -> path to the certificate image (required)
- *   url     -> verification link (optional, shows a "Verify" button)
+ *   pdf     -> path to the original PDF (optional, shows a "View PDF" link)
+ *   url     -> online verification link (optional, shows a "Verify" link)
  *
- * Leave the list empty to show a "coming soon" message instead.
+ * Image tip: use the same size for all images (1600 x 1131 px, landscape)
+ * so every card looks identical.
  */
 (function () {
   'use strict';
 
+  // Oldest first -> newest LAST. The page shows the list in reverse (newest on top).
   var CERTIFICATES = [
-    /* Example (remove the comment marks and edit):
     {
-      title: 'Data Analysis with Python',
-      issuer: 'Example Academy',
-      date: 'Jan 2026',
-      image: 'assets/certificates/example.jpg',
+      title: 'Success Mindset',
+      issuer: 'HP LIFE',
+      date: 'Jun 2024',
+      image: 'assets/certificates/success-mindset-hp-life.jpg',
+      pdf: 'assets/certificates/pdf/success-mindset-hp-life.pdf',
       url: ''
     },
-    */
+    {
+      title: 'Public Relations & Communication Skills',
+      issuer: 'Rwaq',
+      date: 'Jun 2024',
+      image: 'assets/certificates/communication-skills-rwaq.jpg',
+      pdf: 'assets/certificates/pdf/communication-skills-rwaq.pdf',
+      url: ''
+    },
+    {
+      title: 'Learn HTML & CSS',
+      issuer: 'Mahara-Tech (ITI)',
+      date: '2025',
+      image: 'assets/certificates/html-css-mahara-tech.jpg',
+      pdf: 'assets/certificates/pdf/html-css-mahara-tech.pdf',
+      url: ''
+    },
+    {
+      title: 'Algorithm Analysis & Design: A to Z',
+      issuer: 'Udemy',
+      date: 'May 2025',
+      image: 'assets/certificates/algorithm-analysis-udemy.jpg',
+      pdf: 'assets/certificates/pdf/algorithm-analysis-udemy.pdf',
+      url: 'https://ude.my/UC-984700ca-3a66-4e3c-aec8-c9338da0a7a3'
+    },
+    {
+      title: 'Data Analytics Essentials',
+      issuer: 'Cisco Networking Academy',
+      date: 'Jan 2026',
+      image: 'assets/certificates/data-analytics-essentials-cisco.jpg',
+      pdf: 'assets/certificates/pdf/data-analytics-essentials-cisco.pdf',
+      url: ''
+    },
+    {
+      title: 'Business Fundamentals',
+      issuer: 'Mazen Analytics',
+      date: 'Aug 2026',
+      image: 'assets/certificates/business-fundamentals-mazen.jpg',
+      pdf: 'assets/certificates/pdf/business-fundamentals-mazen.pdf',
+      url: ''
+    }
+    // ADD NEW CERTIFICATES HERE (add a comma after the previous one).
+    // The last item in this list appears first on the website.
   ];
+
+  var shown = [];
 
   function escapeHtml(value) {
     return String(value == null ? '' : value)
@@ -49,6 +95,9 @@
     var empty = document.getElementById('certs-empty');
     if (!grid) return;
 
+    // Newest (last in the list) first
+    shown = CERTIFICATES.slice().reverse();
+
     if (!CERTIFICATES.length) {
       grid.innerHTML = '';
       grid.hidden = true;
@@ -59,12 +108,18 @@
     grid.hidden = false;
     if (empty) empty.hidden = true;
 
-    grid.innerHTML = CERTIFICATES.map(function (cert, index) {
+    grid.innerHTML = shown.map(function (cert, index) {
       var meta = [cert.issuer, cert.date].filter(Boolean).map(escapeHtml).join(' · ');
-      var verify = cert.url
-        ? '<a class="cert-verify" href="' + escapeHtml(cert.url) + '" target="_blank" rel="noopener noreferrer">' +
-          escapeHtml(tr('certifications.verify')) + '</a>'
-        : '';
+      var links = '';
+      if (cert.pdf) {
+        links += '<a class="cert-pdf" href="' + escapeHtml(cert.pdf) + '" target="_blank" rel="noopener noreferrer">' +
+          escapeHtml(tr('certifications.viewPdf')) + '</a>';
+      }
+      if (cert.url) {
+        links += '<a class="cert-verify" href="' + escapeHtml(cert.url) + '" target="_blank" rel="noopener noreferrer">' +
+          escapeHtml(tr('certifications.verify')) + '</a>';
+      }
+      var actions = links ? '<div class="cert-actions">' + links + '</div>' : '';
       return (
         '<article class="cert-card glass-card reveal-up is-visible">' +
         '<button type="button" class="cert-thumb" data-cert-index="' + index + '" aria-label="' +
@@ -74,7 +129,7 @@
         '<div class="cert-info">' +
         '<h3 class="cert-title">' + escapeHtml(cert.title) + '</h3>' +
         (meta ? '<p class="cert-meta">' + meta + '</p>' : '') +
-        verify +
+        actions +
         '</div>' +
         '</article>'
       );
@@ -82,7 +137,7 @@
 
     grid.querySelectorAll('.cert-thumb').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        openLightbox(CERTIFICATES[Number(btn.getAttribute('data-cert-index'))]);
+        openLightbox(shown[Number(btn.getAttribute('data-cert-index'))]);
       });
     });
   }

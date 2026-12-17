@@ -119,7 +119,8 @@
         title: 'Certifications',
         empty: 'Certificates will be added here soon.',
         view: 'View certificate',
-        verify: 'Verify'
+        verify: 'Verify',
+        viewPdf: 'View PDF'
       },
       testimonials: {
         tag: 'Feedback & Reviews',

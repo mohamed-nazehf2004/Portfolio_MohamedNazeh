@@ -1610,7 +1610,7 @@ html[dir="rtl"] .service-cta:hover .btn-arrow {
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1600 / 1131;
   padding: 0;
   border: 0;
   background: var(--bg-elevated);
@@ -1651,15 +1651,20 @@ html[dir="rtl"] .service-cta:hover .btn-arrow {
   color: var(--text-muted);
 }
 
-.cert-verify {
-  align-self: flex-start;
-  margin-top: 0.4rem;
+.cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin-top: 0.45rem;
+}
+
+.cert-actions a {
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--accent-highlight);
 }
 
-.cert-verify:hover {
+.cert-actions a:hover {
   text-decoration: underline;
 }
 

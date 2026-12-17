@@ -52,20 +52,22 @@ When `githubUrl` is set, the **GitHub** button automatically appears on both the
 
 ## Adding Certificates
 
-1. Copy the certificate image into `assets/certificates/`.
-2. Open [`js/certifications.js`](js/certifications.js) and add an object to the `CERTIFICATES` list:
+1. Copy the certificate image (JPG/PNG, landscape, ideally 1600 x 1131 px) into `assets/certificates/`.
+   Optionally put the original PDF in `assets/certificates/pdf/`.
+2. Open [`js/certifications.js`](js/certifications.js) and add an object at the **end** of the `CERTIFICATES` list:
 
 ```js
 {
   title: 'Certificate Name',
   issuer: 'Issuing Organization',
-  date: 'Jan 2026',
+  date: 'Jan 2027',
   image: 'assets/certificates/your-image.jpg',
+  pdf: 'assets/certificates/pdf/your-file.pdf', // optional
   url: '' // optional verification link
 }
 ```
 
-Cards appear automatically in the **Certifications** section (after Projects). Click a card to view the full image.
+The **last** certificate in the list is shown **first** on the website. Click a card to view the full image.
 
 ---
 
