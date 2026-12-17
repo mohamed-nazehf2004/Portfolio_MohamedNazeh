@@ -153,10 +153,7 @@
 
       var res = await fetch(endpoint, {
         method: 'GET',
-        headers: {
-          apikey: cfg.SUPABASE_ANON_KEY,
-          Authorization: 'Bearer ' + cfg.SUPABASE_ANON_KEY
-        }
+        headers: window.getAnonHeaders()
       });
 
       if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -288,12 +285,10 @@
       // 1. Insert pending testimonial (RLS enforces status === 'pending')
       var insertRes = await fetch(baseUrl + '/rest/v1/testimonials', {
         method: 'POST',
-        headers: {
+        headers: window.getAnonHeaders({
           'Content-Type': 'application/json',
-          apikey: cfg.SUPABASE_ANON_KEY,
-          Authorization: 'Bearer ' + cfg.SUPABASE_ANON_KEY,
           Prefer: 'return=minimal'
-        },
+        }),
         body: JSON.stringify(payload)
       });
 
@@ -308,11 +303,9 @@
           baseUrl + '/functions/v1/' + (cfg.NOTIFY_FUNCTION_NAME || 'notify-testimonial'),
           {
             method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              apikey: cfg.SUPABASE_ANON_KEY,
-              Authorization: 'Bearer ' + cfg.SUPABASE_ANON_KEY
-            },
+            headers: window.getAnonHeaders({
+              'Content-Type': 'application/json'
+            }),
             body: JSON.stringify({
               full_name: payload.full_name,
               email: payload.email,
