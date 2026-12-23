@@ -70,7 +70,16 @@
       image: 'assets/certificates/business-fundamentals-mazen.jpg',
       pdf: 'assets/certificates/pdf/business-fundamentals-mazen.pdf',
       url: ''
+    },
+    {
+      title: 'Data Analysis Diploma',
+      issuer: 'Mazen Analytics',
+      date: 'Dec 2026',
+      image: 'assets/certificates/data-analysis-diploma-mazen.jpg',
+      pdf: 'assets/certificates/pdf/Data Analysis Deploma.pdf',
+      url: 'https://mazenanalytics.com/verify_certificate.php?code=MAZ-DIP-CA21B0-F3B72E-BAF9C5'
     }
+    
     // ADD NEW CERTIFICATES HERE (add a comma after the previous one).
     // The last item in this list appears first on the website.
   ];
