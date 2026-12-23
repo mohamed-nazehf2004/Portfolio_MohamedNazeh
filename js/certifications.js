@@ -75,7 +75,7 @@
       title: 'Data Analysis Diploma',
       issuer: 'Mazen Analytics',
       date: 'Dec 2026',
-      image: 'assets/certificates/data-analysis-diploma-mazen.jpg',
+      image: 'assets/certificates/Data-Analysis-Diploma.jpg.jpg',
       pdf: 'assets/certificates/pdf/Data Analysis Deploma.pdf',
       url: 'https://mazenanalytics.com/verify_certificate.php?code=MAZ-DIP-CA21B0-F3B72E-BAF9C5'
     }
